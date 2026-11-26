@@ -14,6 +14,11 @@ $name = str_replace(' ', '-', $name);
 $name = str_replace('/', '-', $name);
 $name = str_replace('\\', '-', $name);
 
+if (strlen($name) > 250) {
+    print "'$name' is too long as a file name (".strlen($name)." > 250).\n";
+    die();
+}
+
 if (file_exists('errors/'.$name.'.ini')) {
 	print "There is already an entry for 'errors/$name.ini'. Aborting\n";
 	die();

@@ -61,6 +61,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/psqr:-curl-option-curlopt_ps-must-not-contain-any-null-bytes.html</loc>
+  <lastmod>2026-11-26T09:59:55+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/psqr:-implicitly-marking-parameter-$ps-as-nullable-is-deprecated,-the-explicit-nullable-type-must-be-used-instead.html</loc>
   <lastmod>2026-03-31T09:10:45+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -702,7 +707,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-ppsqr-with-a-1st-argument-which-is-not-null-or-an-object-is-deprecated.html</loc>
-  <lastmod>2026-08-17T14:07:57+00:00</lastmod>
+  <lastmod>2026-11-26T10:01:37+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -712,7 +717,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-ppsqr-with-a-single-argument-is-deprecated.html</loc>
-  <lastmod>2026-08-17T14:16:22+00:00</lastmod>
+  <lastmod>2026-11-26T10:01:50+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1137,7 +1142,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-disable-function-psqr.html</loc>
-  <lastmod>2026-09-09T14:14:24+00:00</lastmod>
+  <lastmod>2026-11-26T10:02:16+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1207,7 +1212,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-modify-header-information---headers-already-sent.html</loc>
-  <lastmod>2026-07-13T08:38:16+00:00</lastmod>
+  <lastmod>2026-11-26T10:02:33+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1851,6 +1856,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-write-to-get-only-virtual-property-ps::$ps.html</loc>
+  <lastmod>2026-11-26T11:25:15+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/case-ps-of-backed-enum-ps-must-have-a-value.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -1992,7 +2002,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/constant-expression-contains-invalid-operations.html</loc>
-  <lastmod>2026-03-31T09:10:46+00:00</lastmod>
+  <lastmod>2026-11-06T21:34:35+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -2023,6 +2033,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/could-not-find-trait-ps.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/could-not-set-rsa-pss-salt-length.html</loc>
+  <lastmod>2026-11-26T10:03:40+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -2088,6 +2103,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/declareqpsr-value-must-be-a-literal.html</loc>
   <lastmod>2026-07-27T16:18:10+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/declaring-ps-constant-called-\namespace\-is-deprecated.html</loc>
+  <lastmod>2026-11-26T11:25:16+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -2461,6 +2481,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/getpathnameqr-must-return-a-string.html</loc>
+  <lastmod>2026-11-26T11:30:16+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/handling-base64-via-mbstring-is-deprecated;-use-base64_encode-base64_decode-instead.html</loc>
   <lastmod>2026-08-17T14:18:45+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -2617,7 +2642,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/instantiation-of-mysqli_stmt-without-providing-the-$query-parameter-is-deprecated.html</loc>
-  <lastmod>2026-09-20T20:00:31+00:00</lastmod>
+  <lastmod>2026-11-26T10:03:15+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -2748,6 +2773,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/key-element-cannot-be-a-reference.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/key-must-not-contain-any-null-bytes.html</loc>
+  <lastmod>2026-11-25T20:13:36+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -2997,7 +3027,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-either-spoofchecker::ltr-or-spoofchecker::rtl.html</loc>
-  <lastmod>2026-10-09T16:53:47+00:00</lastmod>
+  <lastmod>2026-11-26T10:11:52+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3037,7 +3067,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-no-longer-than-pd-characters.html</loc>
-  <lastmod>2026-10-09T17:11:05+00:00</lastmod>
+  <lastmod>2026-11-26T10:12:20+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3097,7 +3127,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-one-of-intlnumberrangeformatter::identity_fallback_single_value,-::identity_fallback_approximately_or_single_value,-::identity_fallback_approximately,-or-::identity_fallback_range.html</loc>
-  <lastmod>2026-10-09T17:11:14+00:00</lastmod>
+  <lastmod>2026-11-26T10:12:39+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3117,7 +3147,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-one-of-the-scandir_sort_ascending,-scandir_sort_descending,-or-scandir_sort_none-constants.html</loc>
-  <lastmod>2026-08-24T20:16:17+00:00</lastmod>
+  <lastmod>2026-11-26T10:05:02+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3162,7 +3192,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-have-a-length-less-than-or-equal-to-pu.html</loc>
-  <lastmod>2026-10-09T17:04:08+00:00</lastmod>
+  <lastmod>2026-11-26T10:13:20+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3183,6 +3213,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-not-be-nan.html</loc>
   <lastmod>2026-08-24T20:16:40+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/must-not-contain-any-null-bytes.html</loc>
+  <lastmod>2026-11-25T16:24:08+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3636,6 +3671,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/path-to-document-must-not-contain-any-null-bytes.html</loc>
+  <lastmod>2026-11-25T20:03:12+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/power-of-base-0-and-negative-exponent-is-deprecated.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -3727,7 +3767,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/providing-a-value-not-in-between-0-and-255-is-deprecated,-this-is-because-a-byte-value-must-be-in-the-[0,-255]-interval.-the-value-used-will-be-constrained-using-pp-256.html</loc>
-  <lastmod>2026-09-20T20:44:17+00:00</lastmod>
+  <lastmod>2026-11-26T10:14:07+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3842,7 +3882,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/returning-from-a-finally-block-is-deprecated.html</loc>
-  <lastmod>2026-09-04T14:35:40+00:00</lastmod>
+  <lastmod>2026-11-26T10:14:25+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -4712,7 +4752,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/the--salt--option-has-been-ignored,-since-providing-a-custom-salt-is-no-longer-supported.html</loc>
-  <lastmod>2026-10-09T14:05:12+00:00</lastmod>
+  <lastmod>2026-11-26T10:18:57+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -5046,8 +5086,13 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/unable-to-escape-string.html</loc>
+  <lastmod>2026-11-26T11:25:21+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/unable-to-generate-salt.html</loc>
-  <lastmod>2026-10-09T16:25:03+00:00</lastmod>
+  <lastmod>2026-11-26T10:19:39+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -5412,7 +5457,12 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/value-must-be-between-0-and-pd.html</loc>
-  <lastmod>2026-08-24T12:55:05+00:00</lastmod>
+  <lastmod>2026-11-26T10:20:32+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/value-must-not-contain-any-null-bytes.html</loc>
+  <lastmod>2026-11-25T20:13:37+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>

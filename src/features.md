@@ -337,6 +337,8 @@
 + byte
   + [argument #2 ($end) must be a single byte string if](messages/argument-s2-q$endr-must-be-a-single-byte-string-if.html)
   + [providing a value not in between 0 and 255 is deprecated, this is because a byte value must be in the [0, 255] interval. the value used will be constrained using %% 256](messages/providing-a-value-not-in-between-0-and-255-is-deprecated,-this-is-because-a-byte-value-must-be-in-the-\[0,-255\]-interval.-the-value-used-will-be-constrained-using-pp-256.html)
++ bzip2
+  + [must have a length less than or equal to %u](messages/must-have-a-length-less-than-or-equal-to-pu.html)
 + calendar
   + [passing bool is deprecated, use 1 or  1 instead](messages/passing-bool-is-deprecated,-use-1-or--1-instead.html)
 + call
@@ -569,6 +571,7 @@
 + compile-time
   + [calling get_class() without arguments is deprecated](messages/calling-get\_classqr-without-arguments-is-deprecated.html)
 + compression
+  + [must have a length less than or equal to %u](messages/must-have-a-length-less-than-or-equal-to-pu.html)
   + [passing an object for argument #2 $option to deflate_init() is deprecated, call get_object_vars() first instead](messages/passing-an-object-for-argument-s2-$option-to-deflate\_initqr-is-deprecated,-call-get\_object\_varsqr-first-instead.html)
   + [passing an object for argument #2 $option to inflate_init() is deprecated, call get_object_vars() first instead](messages/passing-an-object-for-argument-s2-$option-to-inflate\_initqr-is-deprecated,-call-get\_object\_varsqr-first-instead.html)
   + [passing an object for filter parameters for %s is deprecated, call get_object_vars() first instead](messages/passing-an-object-for-filter-parameters-for-ps-is-deprecated,-call-get\_object\_varsqr-first-instead.html)
@@ -617,6 +620,8 @@
   + [traits cannot have constants](messages/traits-cannot-have-constants.html)
 + constant-scalar-expression
   + [constant expression contains invalid operations](messages/constant-expression-contains-invalid-operations.html)
++ constants
+  + [declaring %s constant called \'namespace\' is deprecated](messages/declaring-ps-constant-called-\\namespace\\-is-deprecated.html)
 + constructor
   + [cannot call constructor](messages/cannot-call-constructor.html)
   + [cannot change default fetch mode while fetching](messages/cannot-change-default-fetch-mode-while-fetching.html)
@@ -660,6 +665,7 @@
 + ctype
   + [argument of type %s will be interpreted as string in the future](messages/argument-of-type-ps-will-be-interpreted-as-string-in-the-future.html)
 + curl
+  + [%s(): curl option curlopt_%s must not contain any null bytes](messages/psqr:-curl-option-curlopt\_ps-must-not-contain-any-null-bytes.html)
   + [contains an invalid curl option](messages/contains-an-invalid-curl-option.html)
   + [curlpipe_http1 is deprecated](messages/curlpipe\_http1-is-deprecated.html)
 + curly-bracket
@@ -764,6 +770,9 @@
   + [type %s is redundant with type %s](messages/type-ps-is-redundant-with-type-ps.html)
 + do-while
   + [syntax error, unexpected \',\'](messages/syntax-error,-unexpected-\\,\\.html)
++ dom
+  + [path to document must not contain any null bytes](messages/path-to-document-must-not-contain-any-null-bytes.html)
+  + [value must not contain any null bytes](messages/value-must-not-contain-any-null-bytes.html)
 + double-quote
   + [syntax error, unexpected identifier "%s", expecting "," or ";"](messages/syntax-error,-unexpected-identifier-ps,-expecting-,-or-;.html)
 + dsn
@@ -952,6 +961,7 @@
 + finally
   + [jump into a finally block is disallowed](messages/jump-into-a-finally-block-is-disallowed.html)
   + [jump out of a finally block is disallowed](messages/jump-out-of-a-finally-block-is-disallowed.html)
+  + [returning from a finally block is deprecated](messages/returning-from-a-finally-block-is-deprecated.html)
 + finfo
   + [the $context parameter has no effect for finfo_buffer()](messages/the-$context-parameter-has-no-effect-for-finfo\_bufferqr.html)
 + first-class-callable
@@ -1082,7 +1092,6 @@
 + image
   + [elements must be between %d and %d](messages/elements-must-be-between-pd-and-pd.html)
   + [using the $num_points parameter is deprecated](messages/using-the-$num\_points-parameter-is-deprecated.html)
-+ image-filter
   + [value must be between 0 and %d](messages/value-must-be-between-0-and-pd.html)
 + implements
   + [%s %s cannot implement previously implemented interface %s](messages/ps-ps-cannot-implement-previously-implemented-interface-ps.html)
@@ -1249,6 +1258,7 @@
 + ldap
   + [calling ldap_connect() with oracle specific arguments is deprecated](messages/calling-ldap\_connectqr-with-oracle-specific-arguments-is-deprecated.html)
   + [calling ldap_exop() with more than 4 arguments is deprecated, use ldap_exop_sync() instead](messages/calling-ldap\_exopqr-with-more-than-4-arguments-is-deprecated,-use-ldap\_exop\_syncqr-instead.html)
+  + [key must not contain any null bytes](messages/key-must-not-contain-any-null-bytes.html)
   + [usage of ldap_connect with two arguments is deprecated](messages/usage-of-ldap\_connect-with-two-arguments-is-deprecated.html)
 + lexical
   + [cannot use $this as lexical variable](messages/cannot-use-$this-as-lexical-variable.html)
@@ -1698,6 +1708,7 @@
 + phar
   + [calling %s(resource $stub](messages/calling-psqresource-$stub.html)
   + [entry %s does not exist and cannot be deleted](messages/entry-ps-does-not-exist-and-cannot-be-deleted.html)
+  + [getpathname() must return a string](messages/getpathnameqr-must-return-a-string.html)
   + [iterator %s returned an invalid value (must return a string, a stream, or an splfileinfo object)](messages/iterator-ps-returned-an-invalid-value-qmust-return-a-string,-a-stream,-or-an-splfileinfo-objectr.html)
   + [unlink of "%s" failed, file does not exist](messages/unlink-of-ps-failed,-file-does-not-exist.html)
 + php-variable
@@ -1829,6 +1840,8 @@
   + [type of parameter $%s of hook %s::$%s::set must be compatible with property type](messages/type-of-parameter-$ps-of-hook-ps::$ps::set-must-be-compatible-with-property-type.html)
   + [unknown hook "%s" for property %s::$%s, expected "get" or "set"](messages/unknown-hook-ps-for-property-ps::$ps,-expected-get-or-set.html)
   + [unknown hook  "%s " for property %s::$%s](messages/unknown-hook--ps--for-property-ps::$ps.html)
++ property-hooks
+  + [cannot write to get only virtual property %s::$%s](messages/cannot-write-to-get-only-virtual-property-ps::$ps.html)
 + query-string
   + [deriving $_server[\'argv\'] from the query string is deprecated. configure register_argc_argv=0 to turn this message off](messages/deriving-$\_server\[\\argv\\\]-from-the-query-string-is-deprecated.-configure-register\_argc\_argv=0-to-turn-this-message-off.html)
 + quoted-printable
@@ -1975,7 +1988,7 @@
 + scalar-type
   + [cannot use a scalar value as an array](messages/cannot-use-a-scalar-value-as-an-array.html)
   + [type declaration \'%s\' must be unqualified](messages/type-declaration-\\ps\\-must-be-unqualified.html)
-+ scandir-sort-order
++ scandir
   + [must be one of the scandir_sort_ascending, scandir_sort_descending, or scandir_sort_none constants](messages/must-be-one-of-the-scandir\_sort\_ascending,-scandir\_sort\_descending,-or-scandir\_sort\_none-constants.html)
 + scope
   + [call to %s %s::%s() from global scope](messages/call-to-ps-ps::psqr-from-global-scope.html)
@@ -2087,6 +2100,7 @@
   + [returning bool from comparison function is deprecated](messages/returning-bool-from-comparison-function-is-deprecated.html)
 + spl
   + [__autoload() is no longer supported, use spl_autoload_register() instead](messages/\_\_autoloadqr-is-no-longer-supported,-use-spl\_autoload\_registerqr-instead.html)
+  + [getpathname() must return a string](messages/getpathnameqr-must-return-a-string.html)
   + [is an invalid offset](messages/is-an-invalid-offset.html)
   + [modification of splobjectstorage during gethash() is prohibited](messages/modification-of-splobjectstorage-during-gethashqr-is-prohibited.html)
   + [using spl_autoload_call() as a callback for spl_autoload_unregister() is deprecated,](messages/using-spl\_autoload\_callqr-as-a-callback-for-spl\_autoload\_unregisterqr-is-deprecated,.html)
@@ -2095,6 +2109,7 @@
 + sqlite3
   + [%s(): return value of the authorizer callback must be of type int, %s returned](messages/psqr:-return-value-of-the-authorizer-callback-must-be-of-type-int,-ps-returned.html)
   + [%s(): return value of the collation callback must be of type int, %s returned](messages/psqr:-return-value-of-the-collation-callback-must-be-of-type-int,-ps-returned.html)
+  + [unable to escape string](messages/unable-to-escape-string.html)
   + [use of warnings for sqlite3 is deprecated](messages/use-of-warnings-for-sqlite3-is-deprecated.html)
 + square-bracket
   + [syntax error, unexpected token "]"](messages/syntax-error,-unexpected-token-\].html)
@@ -2203,6 +2218,11 @@
   + [illegal string offset](messages/illegal-string-offset.html)
   + [increment on non alphanumeric string is deprecated](messages/increment-on-non-alphanumeric-string-is-deprecated.html)
   + [increment on non numeric string is deprecated, use str_increment() instead](messages/increment-on-non-numeric-string-is-deprecated,-use-str\_incrementqr-instead.html)
+  + [must be either spoofchecker::ltr or spoofchecker::rtl](messages/must-be-either-spoofchecker::ltr-or-spoofchecker::rtl.html)
+  + [must be no longer than %d characters](messages/must-be-no-longer-than-pd-characters.html)
+  + [must be one of intlnumberrangeformatter::identity_fallback_single_value, ::identity_fallback_approximately_or_single_value, ::identity_fallback_approximately, or ::identity_fallback_range](messages/must-be-one-of-intlnumberrangeformatter::identity\_fallback\_single\_value,-::identity\_fallback\_approximately\_or\_single\_value,-::identity\_fallback\_approximately,-or-::identity\_fallback\_range.html)
+  + [must have a length less than or equal to %u](messages/must-have-a-length-less-than-or-equal-to-pu.html)
+  + [must not contain any null bytes](messages/must-not-contain-any-null-bytes.html)
   + [only the first byte will be assigned to the string offset](messages/only-the-first-byte-will-be-assigned-to-the-string-offset.html)
   + [providing a string that is not one byte long is deprecated. use ord($str[0]) instead](messages/providing-a-string-that-is-not-one-byte-long-is-deprecated.-use-ordq$str\[0\]r-instead.html)
   + [providing a value not in between 0 and 255 is deprecated, this is because a byte value must be in the [0, 255] interval. the value used will be constrained using %% 256](messages/providing-a-value-not-in-between-0-and-255-is-deprecated,-this-is-because-a-byte-value-must-be-in-the-\[0,-255\]-interval.-the-value-used-will-be-constrained-using-pp-256.html)
@@ -2306,11 +2326,11 @@
 + true
   + [trying to access array offset on %s](messages/trying-to-access-array-offset-on-ps.html)
   + [type contains both true and false, bool must be used instead](messages/type-contains-both-true-and-false,-bool-must-be-used-instead.html)
++ try
+  + [returning from a finally block is deprecated](messages/returning-from-a-finally-block-is-deprecated.html)
 + try-catch
   + [syntax error, unexpected \')\', expecting \'|\' or variable (t_variable)](messages/syntax-error,-unexpected-\\r\\,-expecting-\\|\\-or-variable-qt\_variabler.html)
   + [syntax error, unexpected token "#[", expecting ")"](messages/syntax-error,-unexpected-token-s\[,-expecting-r.html)
-+ try-finally
-  + [returning from a finally block is deprecated](messages/returning-from-a-finally-block-is-deprecated.html)
 + type
   + [%s" will be interpreted as a class name. did you mean "%s"? write "%s"%s to suppress this warning](messages/ps-will-be-interpreted-as-a-class-name.-did-you-mean-ps?-write-psps-to-suppress-this-warning.html)
   + [%s(): implicitly marking parameter $%s as nullable is deprecated, the explicit nullable type must be used instead](messages/psqr:-implicitly-marking-parameter-$ps-as-nullable-is-deprecated,-the-explicit-nullable-type-must-be-used-instead.html)
@@ -2364,6 +2384,7 @@
   + [invalid utf 8 codepoint escape](messages/invalid-utf-8-codepoint-escape.html)
   + [invalid utf 8 codepoint escape: codepoint too large](messages/invalid-utf-8-codepoint-escape:-codepoint-too-large.html)
   + [must be a valid normalization form](messages/must-be-a-valid-normalization-form.html)
+  + [must be either spoofchecker::ltr or spoofchecker::rtl](messages/must-be-either-spoofchecker::ltr-or-spoofchecker::rtl.html)
 + uninitialized
   + [type of %s::$%s must be omitted to match the parent definition in class %s](messages/type-of-ps::$ps-must-be-omitted-to-match-the-parent-definition-in-class-ps.html)
 + union-type
@@ -2431,6 +2452,7 @@
 + uuencode
   + [handling uuencode via mbstring is deprecated; use convert_uuencode convert_uudecode instead](messages/handling-uuencode-via-mbstring-is-deprecated;-use-convert\_uuencode-convert\_uudecode-instead.html)
 + validation
+  + [%s(): curl option curlopt_%s must not contain any null bytes](messages/psqr:-curl-option-curlopt\_ps-must-not-contain-any-null-bytes.html)
   + [argument #%d must be greater than or equal to 0](messages/argument-spd-must-be-greater-than-or-equal-to-0.html)
   + [argument #1 ($value) must contain at least one element](messages/argument-s1-q$valuer-must-contain-at-least-one-element.html)
   + [cannot use multiple endian options](messages/cannot-use-multiple-endian-options.html)
@@ -2438,15 +2460,19 @@
   + [filter validation failed: filter %s not satisfied by %s](messages/filter-validation-failed:-filter-ps-not-satisfied-by-ps.html)
   + [filter validation failed: not an array (got %s)](messages/filter-validation-failed:-not-an-array-qgot-psr.html)
   + [filter validation failed: object of type %s has no __tostring() method](messages/filter-validation-failed:-object-of-type-ps-has-no-\_\_tostringqr-method.html)
+  + [key must not contain any null bytes](messages/key-must-not-contain-any-null-bytes.html)
   + [must be a callable, null given](messages/must-be-a-callable,-null-given.html)
   + [must be a multiple of argument #2 ($word_size)](messages/must-be-a-multiple-of-argument-s2-q$word\_sizer.html)
   + [must be greater than or equal to 1](messages/must-be-greater-than-or-equal-to-1.html)
+  + [must not contain any null bytes](messages/must-not-contain-any-null-bytes.html)
   + [passing false or null is deprecated since 8.4](messages/passing-false-or-null-is-deprecated-since-8.4.html)
   + [passing the encoding as third parameter is deprecated. use an explicit zero offset](messages/passing-the-encoding-as-third-parameter-is-deprecated.-use-an-explicit-zero-offset.html)
+  + [path to document must not contain any null bytes](messages/path-to-document-must-not-contain-any-null-bytes.html)
   + [security level must be one of "noauthnopriv", "authnopriv", or "authpriv](messages/security-level-must-be-one-of-noauthnopriv,-authnopriv,-or-authpriv.html)
   + [security protocol must be one of "aes128", or "aes e_error](messages/security-protocol-must-be-one-of-aes128,-or-aes-e\_error.html)
   + [security protocol must be one of "des", "aes128", or "aes e_error](messages/security-protocol-must-be-one-of-des,-aes128,-or-aes-e\_error.html)
   + [unknown filter with id](messages/unknown-filter-with-id.html)
+  + [value must not contain any null bytes](messages/value-must-not-contain-any-null-bytes.html)
 + value
   + [value of type %s is not callable](messages/value-of-type-ps-is-not-callable.html)
 + valueerror

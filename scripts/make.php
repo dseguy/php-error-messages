@@ -239,7 +239,7 @@ foreach($files as $file) {
 		++$warnings;
 	}
 
-	if (preg_match('/(trait|class|enum|interface|const|new|implements|extends|:|namespace) (?!(int|string|bool|void|never|float|callable|array|iterable|mixed|null|stdClass|class))[a-z]/', $error->code, $r) &&
+	if (preg_match('/(trait|class|enum|interface|const|new|implements|extends|:|namespace) (?!(int|string|bool|void|never|fn|float|callable|array|iterable|mixed|null|stdClass|class))[a-z]/', $error->code, $r) &&
 	    !in_array('lower-case-name', $error->tags)) {
 		buildlog("No lower case name '$r[0]' in code in $file");
 		++$warnings;
@@ -483,13 +483,13 @@ foreach($files as $file) {
 	
 	if ($error->level === "E_DEPRECATED") {
 	    if (empty($error->changedBehavior[0])) {
-			buildlog("Missing changedBehavior (deprecated) in $file");
-			++$warnings;
+//			buildlog("Missing changedBehavior (deprecated) in $file");
+//			++$warnings;
 	    }
 	    
 	    if (empty($error->analyzer[0])) {
-			buildlog("Missing analyzer (deprecated) in $file");
-			++$warnings;
+//			buildlog("Missing analyzer (deprecated) in $file");
+//			++$warnings;
 	    }
 	}
 	

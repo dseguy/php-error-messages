@@ -8,6 +8,8 @@ Constant expressions allows literals, other constants, and most of the operators
 
 Properties are allowed, but only on enumeration's cases. New and arrays are allowed, and so does the ternary and coalesce operators, leading to possible conditional constants expressions (sic). Magic constant are also OK.
 
+Cast operators are allowed in constant expression since PHP 8.5. Until then, they are a compilation error.
+
 ## Example
 
 ```php
@@ -16,6 +18,9 @@ Properties are allowed, but only on enumeration's cases. New and arrays are allo
 class X {
 	// invalid, because of the usage of the variable
 	const X = $a;
+	
+	// invalid until PHP 8.5
+	const T = (int) 0.1;
 }
 
 ?>

@@ -17,7 +17,7 @@ class X {
 
 $prop = new ReflectionProperty(X::class, 'count');
 
-// deprecated: the object argument is missing
+// deprecated. The object argument is missing
 $prop->setValue(42);
 
 var_dump(X::$count);

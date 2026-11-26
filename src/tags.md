@@ -28,8 +28,6 @@
 + bug
   + [cannot use  "%s " as %s as it is reserved](messages/cannot-use--ps--as-ps-as-it-is-reserved.html)
   + [syntax error, unexpected token "(int)"](messages/syntax-error,-unexpected-token-qintr.html)
-+ bzip2
-  + [must have a length less than or equal to %u](messages/must-have-a-length-less-than-or-equal-to-pu.html)
 + callable
   + [callables of the form [ "%s](messages/callables-of-the-form-\[-ps.html)
   + [use of  "parent " in callables is deprecated](messages/use-of--parent--in-callables-is-deprecated.html)
@@ -97,6 +95,8 @@
   + [define(): argument #3 ($case_insensitive) is ignored and treated as false since declaration of case insensitive constants is no longer supported, passing the argument explicitly is unnecessary](messages/defineqr:-argument-s3-q$case\_insensitiver-is-ignored-and-treated-as-false-since-declaration-of-case-insensitive-constants-is-no-longer-supported,-passing-the-argument-explicitly-is-unnecessary.html)
   + [define(): argument #3 ($case_insensitive) is ignored since declaration of case insensitive constants is no longer supported, this will be an error in php 9.0](messages/defineqr:-argument-s3-q$case\_insensitiver-is-ignored-since-declaration-of-case-insensitive-constants-is-no-longer-supported,-this-will-be-an-error-in-php-9.0.html)
   + [undefined constant "%s](messages/undefined-constant-ps.html)
++ constants
+  + [declaring %s constant called \'namespace\' is deprecated](messages/declaring-ps-constant-called-\\namespace\\-is-deprecated.html)
 + constructor
   + [calling dateperiod::__construct(string $isostr, int $options = 0) is deprecated,](messages/calling-dateperiod::\_\_constructqstring-$isostr,-int-$options-=-0r-is-deprecated,.html)
   + [calling intlgregoriancalendar::__construct() with more than 2 arguments is deprecated,](messages/calling-intlgregoriancalendar::\_\_constructqr-with-more-than-2-arguments-is-deprecated,.html)
@@ -110,6 +110,8 @@
   + [the $escape parameter must be provided, as its default value will change, either explicitly or via splfileobject::setcsvcontrol()](messages/the-$escape-parameter-must-be-provided,-as-its-default-value-will-change,-either-explicitly-or-via-splfileobject::setcsvcontrolqr.html)
 + ctype
   + [argument of type %s will be interpreted as string in the future](messages/argument-of-type-ps-will-be-interpreted-as-string-in-the-future.html)
++ curl
+  + [%s(): curl option curlopt_%s must not contain any null bytes](messages/psqr:-curl-option-curlopt\_ps-must-not-contain-any-null-bytes.html)
 + date
   + [the maximum representable range is 2_147_483_647 seconds (roughly 68 years)](messages/the-maximum-representable-range-is-2\_147\_483\_647-seconds-qroughly-68-yearsr.html)
   + [the maximum representable range is 9_223_372_035 seconds (roughly 292 years)](messages/the-maximum-representable-range-is-9\_223\_372\_035-seconds-qroughly-292-yearsr.html)
@@ -171,6 +173,7 @@
   + [constant %s is deprecated](messages/constant-ps-is-deprecated.html)
   + [constant %s::%s is deprecated](messages/constant-ps::ps-is-deprecated.html)
   + [creation of dynamic property %s::$" zend_long_fmt " is deprecated](messages/creation-of-dynamic-property-ps::$-zend\_long\_fmt--is-deprecated.html)
+  + [declaring %s constant called \'namespace\' is deprecated](messages/declaring-ps-constant-called-\\namespace\\-is-deprecated.html)
   + [declaring %s constant called namespace is deprecated](messages/declaring-ps-constant-called-namespace-is-deprecated.html)
   + [decrement on empty string is deprecated as non numeric](messages/decrement-on-empty-string-is-deprecated-as-non-numeric.html)
   + [decrement on non numeric string has no effect and is deprecated](messages/decrement-on-non-numeric-string-has-no-effect-and-is-deprecated.html)
@@ -234,6 +237,9 @@
 + dnf
   + [type %s is redundant as it is more restrictive than type %s](messages/type-ps-is-redundant-as-it-is-more-restrictive-than-type-ps.html)
   + [type %s is redundant with type %s](messages/type-ps-is-redundant-with-type-ps.html)
++ dom
+  + [path to document must not contain any null bytes](messages/path-to-document-must-not-contain-any-null-bytes.html)
+  + [value must not contain any null bytes](messages/value-must-not-contain-any-null-bytes.html)
 + dynamic-call
   + [cannot call %ps() dynamically](messages/cannot-call-ppsqr-dynamically.html)
 + dynamic-property
@@ -346,6 +352,8 @@
   + [class %s implementing sessionhandlerinterface is missing the validateid() method which will be required in php 9.0](messages/class-ps-implementing-sessionhandlerinterface-is-missing-the-validateidqr-method-which-will-be-required-in-php-9.0.html)
 + internal
   + [parameter must have a name](messages/parameter-must-have-a-name.html)
++ internals
+  + [invalid printf specifier  "p%c e_core_error](messages/invalid-printf-specifier--ppc-e\_core\_error.html)
 + intersection
   + [type %s cannot be part of an intersection type](messages/type-ps-cannot-be-part-of-an-intersection-type.html)
 + intl
@@ -374,6 +382,8 @@
   + [cannot use %s() on internal class %ps](messages/cannot-use-psqr-on-internal-class-pps.html)
   + [cannot use %s() on static property %ps::$%ps](messages/cannot-use-psqr-on-static-property-pps::$pps.html)
   + [cannot use %s() on virtual property %ps::$%ps](messages/cannot-use-psqr-on-virtual-property-pps::$pps.html)
++ ldap
+  + [key must not contain any null bytes](messages/key-must-not-contain-any-null-bytes.html)
 + limits
   + [maximum depth of %d exceeded. the depth limit can be changed using the max_depth unserialize() option](messages/maximum-depth-of-pd-exceeded.-the-depth-limit-can-be-changed-using-the-max\_depth-unserializeqr-option.html)
 + lint
@@ -446,8 +456,6 @@
   + [must contain a type for object id %s](messages/must-contain-a-type-for-object-id-ps.html)
   + [must contain a value for object id %s](messages/must-contain-a-value-for-object-id-ps.html)
   + [must not be empty when passed as an array](messages/must-not-be-empty-when-passed-as-an-array.html)
-+ no generation
-  + [unable to generate salt](messages/unable-to-generate-salt.html)
 + no-closing-tag
   + [syntax error, unexpected end of file](messages/syntax-error,-unexpected-end-of-file.html)
   + [syntax error, unexpected string content](messages/syntax-error,-unexpected-string-content.html)
@@ -456,12 +464,16 @@
   + [jit is incompatible with third party extensions that override zend_execute_ex(). jit disabled.](messages/jit-is-incompatible-with-third-party-extensions-that-override-zend\_execute\_exqr.-jit-disabled..html)
   + [module "%s" is already loaded](messages/module-ps-is-already-loaded.html)
   + [parameter must have a name](messages/parameter-must-have-a-name.html)
+  + [unable to generate salt](messages/unable-to-generate-salt.html)
 + no-opening-tag
   + [strict_types declaration must be the very first statement in the script](messages/strict\_types-declaration-must-be-the-very-first-statement-in-the-script.html)
 + non-instantiable
   + [cannot directly construct directory, use dir() instead](messages/cannot-directly-construct-directory,-use-dirqr-instead.html)
   + [sqlite3result cannot be directly instantiated](messages/sqlite3result-cannot-be-directly-instantiated.html)
 + not generated
+  + [%ps](messages/pps.html)
+  + [alias](messages/alias.html)
+  + [backend %s not available](messages/backend-ps-not-available.html)
   + [classes must be first marked as attribute before being able to be registered as internal attribute class](messages/classes-must-be-first-marked-as-attribute-before-being-able-to-be-registered-as-internal-attribute-class.html)
   + [enum "%s" not found](messages/enum-ps-not-found.html)
   + [failed to open stream from socketpair](messages/failed-to-open-stream-from-socketpair.html)
@@ -469,6 +481,7 @@
   + [failed to update the userinfo](messages/failed-to-update-the-userinfo.html)
   + [generated salt too short](messages/generated-salt-too-short.html)
   + [is an unsupported rounding mode](messages/is-an-unsupported-rounding-mode.html)
+  + [must be between 0 and 4294967295](messages/must-be-between-0-and-4294967295.html)
   + [only internal classes can be registered as compiler attribute](messages/only-internal-classes-can-be-registered-as-compiler-attribute.html)
   + [static function %s%s%s() cannot be abstract](messages/static-function-pspspsqr-cannot-be-abstract.html)
   + [unknown parser](messages/unknown-parser.html)
@@ -537,7 +550,10 @@
   + [calling pg_fetch_result() with 2 arguments is deprecated,](messages/calling-pg\_fetch\_resultqr-with-2-arguments-is-deprecated,.html)
 + phar
   + [calling %s(resource $stub](messages/calling-psqresource-$stub.html)
+  + [getpathname() must return a string](messages/getpathnameqr-must-return-a-string.html)
   + [iterator %s returned an invalid value (must return a string, a stream, or an splfileinfo object)](messages/iterator-ps-returned-an-invalid-value-qmust-return-a-string,-a-stream,-or-an-splfileinfo-objectr.html)
++ php.ini
+  + [cannot disable function %s()](messages/cannot-disable-function-psqr.html)
 + php://filter
   + [using more than %d filters in a php:  filter url is deprecated](messages/using-more-than-pd-filters-in-a-php:--filter-url-is-deprecated.html)
 + polling
@@ -549,6 +565,8 @@
 + printf
   + [missing format specifier at end of string](messages/missing-format-specifier-at-end-of-string.html)
   + [unknown format specifier "%c](messages/unknown-format-specifier-pc.html)
++ properties
+  + [cannot write to get only virtual property %s::$%s](messages/cannot-write-to-get-only-virtual-property-ps::$ps.html)
 + property
   + [default value for property of type %s may not be null. use the nullable type %s to allow null default value](messages/default-value-for-property-of-type-ps-may-not-be-null.-use-the-nullable-type-ps-to-allow-null-default-value.html)
 + property hook
@@ -562,6 +580,8 @@
 + property-hook
   + [cannot redeclare property hook  "%s](messages/cannot-redeclare-property-hook--ps.html)
   + [cannot use %s() on virtual property %ps::$%ps](messages/cannot-use-psqr-on-virtual-property-pps::$pps.html)
++ property-hooks
+  + [cannot write to get only virtual property %s::$%s](messages/cannot-write-to-get-only-virtual-property-ps::$ps.html)
 + random
   + [the mt_rand_php variant of mt19937 is deprecated](messages/the-mt\_rand\_php-variant-of-mt19937-is-deprecated.html)
   + [unable to generate salt](messages/unable-to-generate-salt.html)
@@ -629,6 +649,7 @@
   + [cannot disable function %s()](messages/cannot-disable-function-psqr.html)
   + [looking up the dsn from a uri is deprecated due to possible security concerns with dsns coming from remote uris](messages/looking-up-the-dsn-from-a-uri-is-deprecated-due-to-possible-security-concerns-with-dsns-coming-from-remote-uris.html)
   + [maximum depth of %d exceeded. the depth limit can be changed using the max_depth unserialize() option](messages/maximum-depth-of-pd-exceeded.-the-depth-limit-can-be-changed-using-the-max\_depth-unserializeqr-option.html)
+  + [unable to escape string](messages/unable-to-escape-string.html)
   + [using more than %d filters in a php:  filter url is deprecated](messages/using-more-than-pd-filters-in-a-php:--filter-url-is-deprecated.html)
 + serialization
   + [cannot deserialize arrayobject with iterator class %s; this class is not derived from arrayiterator](messages/cannot-deserialize-arrayobject-with-iterator-class-ps;-this-class-is-not-derived-from-arrayiterator.html)
@@ -675,12 +696,14 @@
   + [void cannot be used as a parameter type](messages/void-cannot-be-used-as-a-parameter-type.html)
 + spl
   + [cannot deserialize arrayobject with iterator class %s; this class is not derived from arrayiterator](messages/cannot-deserialize-arrayobject-with-iterator-class-ps;-this-class-is-not-derived-from-arrayiterator.html)
+  + [getpathname() must return a string](messages/getpathnameqr-must-return-a-string.html)
   + [using spl_autoload_call() as a callback for spl_autoload_unregister() is deprecated,](messages/using-spl\_autoload\_callqr-as-a-callback-for-spl\_autoload\_unregisterqr-is-deprecated,.html)
 + spoofchecker
   + [must be either spoofchecker::ltr or spoofchecker::rtl](messages/must-be-either-spoofchecker::ltr-or-spoofchecker::rtl.html)
 + sqlite
   + [%s(): return value of the authorizer callback must be of type int, %s returned](messages/psqr:-return-value-of-the-authorizer-callback-must-be-of-type-int,-ps-returned.html)
   + [%s(): return value of the collation callback must be of type int, %s returned](messages/psqr:-return-value-of-the-collation-callback-must-be-of-type-int,-ps-returned.html)
+  + [unable to escape string](messages/unable-to-escape-string.html)
 + ssl
   + [the  "ssl_method " option is deprecated. use  "ssl " stream context options instead](messages/the--ssl\_method--option-is-deprecated.-use--ssl--stream-context-options-instead.html)
 + static
@@ -718,6 +741,7 @@
   + [decrement on empty string is deprecated as non numeric](messages/decrement-on-empty-string-is-deprecated-as-non-numeric.html)
   + [decrement on non numeric string has no effect and is deprecated](messages/decrement-on-non-numeric-string-has-no-effect-and-is-deprecated.html)
   + [illegal string offset](messages/illegal-string-offset.html)
+  + [must not contain any null bytes](messages/must-not-contain-any-null-bytes.html)
   + [providing a string that is not one byte long is deprecated. use ord($str[0]) instead](messages/providing-a-string-that-is-not-one-byte-long-is-deprecated.-use-ordq$str\[0\]r-instead.html)
   + [providing a value not in between 0 and 255 is deprecated, this is because a byte value must be in the [0, 255] interval. the value used will be constrained using %% 256](messages/providing-a-value-not-in-between-0-and-255-is-deprecated,-this-is-because-a-byte-value-must-be-in-the-\[0,-255\]-interval.-the-value-used-will-be-constrained-using-pp-256.html)
 + strings
@@ -930,6 +954,7 @@
 + use
   + [cannot declare const %s because](messages/cannot-declare-const-ps-because.html)
 + validation
+  + [%s(): curl option curlopt_%s must not contain any null bytes](messages/psqr:-curl-option-curlopt\_ps-must-not-contain-any-null-bytes.html)
   + [argument #1 ($start) must be a single byte string if](messages/argument-s1-q$startr-must-be-a-single-byte-string-if.html)
   + [cannot be 0](messages/cannot-be-0.html)
   + [cannot deserialize arrayobject with iterator class %s; this class is not derived from arrayiterator](messages/cannot-deserialize-arrayobject-with-iterator-class-ps;-this-class-is-not-derived-from-arrayiterator.html)
@@ -940,6 +965,7 @@
   + [elements must be between %d and %d](messages/elements-must-be-between-pd-and-pd.html)
   + [has a malformed ipv6 address, closing square bracket missing](messages/has-a-malformed-ipv6-address,-closing-square-bracket-missing.html)
   + [internal function %s%s%s() does not accept named variadic arguments](messages/internal-function-pspspsqr-does-not-accept-named-variadic-arguments.html)
+  + [key must not contain any null bytes](messages/key-must-not-contain-any-null-bytes.html)
   + [must be a bitmask of posix_f_ok, posix_r_ok, posix_w_ok, and posix_x_ok](messages/must-be-a-bitmask-of-posix\_f\_ok,-posix\_r\_ok,-posix\_w\_ok,-and-posix\_x\_ok.html)
   + [must be a combination of msg_oob, msg_peek, msg_waitall, msg_dontwait, msg_errqueue, and msg_cmsg_cloexec for af_packet sockets](messages/must-be-a-combination-of-msg\_oob,-msg\_peek,-msg\_waitall,-msg\_dontwait,-msg\_errqueue,-and-msg\_cmsg\_cloexec-for-af\_packet-sockets.html)
   + [must be a concrete class](messages/must-be-a-concrete-class.html)
@@ -974,9 +1000,11 @@
   + [must not be empty when passed as an array](messages/must-not-be-empty-when-passed-as-an-array.html)
   + [must not be empty](messages/must-not-be-empty.html)
   + [must not be nan](messages/must-not-be-nan.html)
+  + [must not contain any null bytes](messages/must-not-contain-any-null-bytes.html)
   + [must not exceed %d bytes](messages/must-not-exceed-pd-bytes.html)
   + [partial application of %s() expects %s %d arguments, %d given](messages/partial-application-of-psqr-expects-ps-pd-arguments,-pd-given.html)
   + [partial application of %s() expects at most %d arguments, %d given](messages/partial-application-of-psqr-expects-at-most-pd-arguments,-pd-given.html)
+  + [path to document must not contain any null bytes](messages/path-to-document-must-not-contain-any-null-bytes.html)
   + [setlocale() expects exactly 2 arguments when argument #2 ($locales) is an array, %d given](messages/setlocaleqr-expects-exactly-2-arguments-when-argument-s2-q$localesr-is-an-array,-pd-given.html)
   + [stream context option error_mode must be of type streamerrormode](messages/stream-context-option-error\_mode-must-be-of-type-streamerrormode.html)
   + [stream context option error_store must be of type streamerrorstore](messages/stream-context-option-error\_store-must-be-of-type-streamerrorstore.html)
@@ -987,6 +1015,7 @@
   + [the maximum representable range is 2_147_483_647 seconds (roughly 68 years)](messages/the-maximum-representable-range-is-2\_147\_483\_647-seconds-qroughly-68-yearsr.html)
   + [the maximum representable range is 9_223_372_035 seconds (roughly 292 years)](messages/the-maximum-representable-range-is-9\_223\_372\_035-seconds-qroughly-292-yearsr.html)
   + [value must be between 0 and %d](messages/value-must-be-between-0-and-pd.html)
+  + [value must not contain any null bytes](messages/value-must-not-contain-any-null-bytes.html)
 + variadic
   + [internal function %s%s%s() does not accept named variadic arguments](messages/internal-function-pspspsqr-does-not-accept-named-variadic-arguments.html)
   + [only the last parameter can be variadic](messages/only-the-last-parameter-can-be-variadic.html)

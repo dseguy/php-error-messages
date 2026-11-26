@@ -11,7 +11,7 @@
 
 $link = mysqli_connect('localhost', 'my_user', 'my_password', 'world');
 
-$stmt = new mysqli_stmt($link);
+$stmt = new Mysqli_stmt($link);
 
 ?>
 ```

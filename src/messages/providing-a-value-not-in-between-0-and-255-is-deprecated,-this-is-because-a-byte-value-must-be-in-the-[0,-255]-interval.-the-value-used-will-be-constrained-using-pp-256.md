@@ -12,7 +12,7 @@ As of PHP 8.5, calling `chr()` with a value outside the `[0, 255]` interval emit
 <?php
 
 // A byte can only hold a value in [0, 255]; anything outside
-// that range was silently wrapped with % 256.
+// that range was silently wrapped with a modulo 256.
 echo chr(256);  // same as chr(0)
 echo chr(-1);   // same as chr(255)
 
