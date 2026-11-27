@@ -252,6 +252,7 @@
   + [attribute "%s" cannot target %s (allowed targets: %s)](messages/attribute-ps-cannot-target-ps-qallowed-targets:-psr.html)
   + [cannot apply attributes to multiple constants at once](messages/cannot-apply-attributes-to-multiple-constants-at-once.html)
   + [cannot create closure as attribute argument](messages/cannot-create-closure-as-attribute-argument.html)
+  + [cannot directly instantiate reflectionattribute](messages/cannot-directly-instantiate-reflectionattribute.html)
   + [cannot use unpacking in attribute argument list](messages/cannot-use-unpacking-in-attribute-argument-list.html)
   + [has #[ override] attribute, but no matching parent method exists](messages/has-s\[-override\]-attribute,-but-no-matching-parent-method-exists.html)
   + [syntax error, unexpected fully qualified name "%s", expecting "function" or "const"](messages/syntax-error,-unexpected-fully-qualified-name-ps,-expecting-function-or-const.html)
@@ -1029,6 +1030,8 @@
   + [the "generator" class is reserved for internal use and cannot be manually instantiated](messages/the-generator-class-is-reserved-for-internal-use-and-cannot-be-manually-instantiated.html)
   + [the  "yield " expression can only be used inside a function](messages/the--yield--expression-can-only-be-used-inside-a-function.html)
   + [trying to clone an uncloneable object of class %s](messages/trying-to-clone-an-uncloneable-object-of-class-ps.html)
++ generators
+  + [cannot fetch information from a closed generator](messages/cannot-fetch-information-from-a-closed-generator.html)
 + get_class
   + [syntax error, unexpected identifier "%s", expecting variable or "$"](messages/syntax-error,-unexpected-identifier-ps,-expecting-variable-or-$.html)
 + global
@@ -1212,6 +1215,8 @@
   + [datetimezone object is unconstructed](messages/datetimezone-object-is-unconstructed.html)
   + [intllistformatter object is already constructed](messages/intllistformatter-object-is-already-constructed.html)
   + [passing bool is deprecated, use 1 or  1 instead](messages/passing-bool-is-deprecated,-use-1-or--1-instead.html)
++ io-poll
+  + [cannot directly construct watcher, use context::add](messages/cannot-directly-construct-watcher,-use-context::add.html)
 + is_object
   + [__clone method called on non object](messages/\_\_clone-method-called-on-non-object.html)
 + isset
@@ -1438,6 +1443,9 @@
   + [illegal function name](messages/illegal-function-name.html)
   + [method name must be a string](messages/method-name-must-be-a-string.html)
   + [syntax error, unexpected token "extends", expecting identifier](messages/syntax-error,-unexpected-token-extends,-expecting-identifier.html)
++ named-arguments
+  + [cannot use named placeholder for unknown or variadic parameter $%s](messages/cannot-use-named-placeholder-for-unknown-or-variadic-parameter-$ps.html)
+  + [named parameter $%s overwrites previous %s](messages/named-parameter-$ps-overwrites-previous-ps.html)
 + named-parameter
   + [%s%s%s() does not accept unknown named parameters](messages/pspspsqr-does-not-accept-unknown-named-parameters.html)
   + [array_merge() does not accept unknown named parameters](messages/array\_mergeqr-does-not-accept-unknown-named-parameters.html)
@@ -1677,6 +1685,7 @@
   + [unparenthesized \`a ?: b ? c : d\` is not supported.](messages/unparenthesized-\\\`a-?:-b-?-c-:-d\\\`-is-not-supported..html)
 + partial-application
   + [cannot combine partial application and unpacking](messages/cannot-combine-partial-application-and-unpacking.html)
+  + [cannot use named placeholder for unknown or variadic parameter $%s](messages/cannot-use-named-placeholder-for-unknown-or-variadic-parameter-$ps.html)
   + [partial application of %s() expects %s %d arguments, %d given](messages/partial-application-of-psqr-expects-ps-pd-arguments,-pd-given.html)
   + [partial application of %s() expects at most %d arguments, %d given](messages/partial-application-of-psqr-expects-at-most-pd-arguments,-pd-given.html)
   + [variadic placeholder may only appear once](messages/variadic-placeholder-may-only-appear-once.html)
@@ -1921,6 +1930,8 @@
   + [calling %ps() with a single argument is deprecated](messages/calling-ppsqr-with-a-single-argument-is-deprecated.html)
   + [calling reflectionmethod::__construct() with 1 argument is deprecated,](messages/calling-reflectionmethod::\_\_constructqr-with-1-argument-is-deprecated,.html)
   + [cannot be null when argument #1 ($objectormethod) is an object](messages/cannot-be-null-when-argument-s1-q$objectormethodr-is-an-object.html)
+  + [cannot directly instantiate reflectionattribute](messages/cannot-directly-instantiate-reflectionattribute.html)
+  + [cannot fetch information from a closed generator](messages/cannot-fetch-information-from-a-closed-generator.html)
   + [cannot use %s() on dynamic property %ps::$%ps](messages/cannot-use-psqr-on-dynamic-property-pps::$pps.html)
   + [cannot use %s() on internal class %ps](messages/cannot-use-psqr-on-internal-class-pps.html)
   + [cannot use %s() on static property %ps::$%ps](messages/cannot-use-psqr-on-static-property-pps::$pps.html)
@@ -2049,6 +2060,7 @@
   + [providing an object to argument #1 ($sessionhandler) which does not have the validateid() method defined is deprecated](messages/providing-an-object-to-argument-s1-q$sessionhandlerr-which-does-not-have-the-validateidqr-method-defined-is-deprecated.html)
   + [providing individual callbacks instead of an object implementing sessionhandlerinterface is deprecated](messages/providing-individual-callbacks-instead-of-an-object-implementing-sessionhandlerinterface-is-deprecated.html)
   + [session callback must have a return value of type bool, %s returned](messages/session-callback-must-have-a-return-value-of-type-bool,-ps-returned.html)
+  + [session id must be of type string, %s given](messages/session-id-must-be-of-type-string,-ps-given.html)
   + [session.sid_bits_per_character ini setting is deprecated](messages/session.sid\_bits\_per\_character-ini-setting-is-deprecated.html)
   + [session.sid_length ini setting is deprecated](messages/session.sid\_length-ini-setting-is-deprecated.html)
   + [usage of session.referer_check ini setting is deprecated](messages/usage-of-session.referer\_check-ini-setting-is-deprecated.html)
@@ -2274,6 +2286,8 @@
 + tick
   + [syntax error, unexpected token "=", expecting identifier](messages/syntax-error,-unexpected-token-=,-expecting-identifier.html)
   + [unsupported declare \'%s\'](messages/unsupported-declare-\\ps\\.html)
++ time
+  + [cannot directly construct time  duration, use time  duration::from*() methods instead](messages/cannot-directly-construct-time--duration,-use-time--duration::from\*qr-methods-instead.html)
 + tls
   + [must be openssl_encoding_der or openssl_encoding_pem](messages/must-be-openssl\_encoding\_der-or-openssl\_encoding\_pem.html)
   + [must not exceed %d bytes](messages/must-not-exceed-pd-bytes.html)

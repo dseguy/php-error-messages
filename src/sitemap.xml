@@ -16,6 +16,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/pps.html</loc>
+  <lastmod>2026-11-26T10:35:39+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/ps-returned-as-member-variable-from-__sleepqr-but-does-not-exist.html</loc>
   <lastmod>2026-03-31T09:10:45+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -441,6 +446,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/alias.html</loc>
+  <lastmod>2026-11-26T10:35:36+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/an-alias-qpsr-was-defined-for-method-psqr,-but-this-method-does-not-exist.html</loc>
   <lastmod>2026-03-31T09:10:45+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -636,6 +646,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/backend-ps-not-available.html</loc>
+  <lastmod>2026-11-26T10:35:33+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/bad-class-name-in-the-catch-statement.html</loc>
   <lastmod>2026-07-27T16:18:02+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -727,7 +742,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-psqr-with-2-arguments-is-deprecated,.html</loc>
-  <lastmod>2026-09-09T14:14:08+00:00</lastmod>
+  <lastmod>2026-11-27T17:56:53+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -802,12 +817,12 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-pg_fetch_resultqr-with-2-arguments-is-deprecated,.html</loc>
-  <lastmod>2026-09-09T14:13:47+00:00</lastmod>
+  <lastmod>2026-11-27T17:57:06+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-reflectionmethod::__constructqr-with-1-argument-is-deprecated,.html</loc>
-  <lastmod>2026-09-09T14:13:54+00:00</lastmod>
+  <lastmod>2026-11-27T17:58:17+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -817,7 +832,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/calling-stream_context_set_optionqr-with-2-arguments-is-deprecated,.html</loc>
-  <lastmod>2026-10-09T16:25:53+00:00</lastmod>
+  <lastmod>2026-11-27T17:58:32+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1141,8 +1156,28 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-directly-construct-time--duration,-use-time--duration::from*qr-methods-instead.html</loc>
+  <lastmod>2026-11-27T17:42:16+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-directly-construct-watcher,-use-context::add.html</loc>
+  <lastmod>2026-11-27T17:42:17+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-directly-instantiate-reflectionattribute.html</loc>
+  <lastmod>2026-11-27T17:58:53+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-disable-function-psqr.html</loc>
   <lastmod>2026-11-26T10:02:16+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-fetch-information-from-a-closed-generator.html</loc>
+  <lastmod>2026-11-27T17:59:26+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1337,7 +1372,7 @@
  </url>
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-redeclare-function-psqr.html</loc>
-  <lastmod>2026-09-09T14:14:49+00:00</lastmod>
+  <lastmod>2026-11-27T17:59:53+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -1741,6 +1776,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-use-named-placeholder-for-unknown-or-variadic-parameter-$ps.html</loc>
+  <lastmod>2026-11-27T17:42:20+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/cannot-use-object-of-type-ps-as-array.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -2106,8 +2146,8 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
-  <loc>https://php-errors.readthedocs.io/en/latest/messages/declaring-ps-constant-called-\namespace\-is-deprecated.html</loc>
-  <lastmod>2026-11-26T11:25:16+00:00</lastmod>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/declaring-ps-constant-called-namespace-is-deprecated.html</loc>
+  <lastmod>2026-11-27T17:54:12+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3006,6 +3046,11 @@
   <changefreq>yearly</changefreq>
  </url>
  <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-between-0-and-4294967295.html</loc>
+  <lastmod>2026-11-26T10:18:18+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-be-between-1-and-plu.html</loc>
   <lastmod>2026-10-09T16:52:48+00:00</lastmod>
   <changefreq>yearly</changefreq>
@@ -3243,6 +3288,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/must-not-use-parent::$ps::psqr-outside-a-property-hook.html</loc>
   <lastmod>2026-03-31T09:10:46+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/named-parameter-$ps-overwrites-previous-ps.html</loc>
+  <lastmod>2026-11-27T17:42:21+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>
@@ -3918,6 +3968,11 @@
  <url>
   <loc>https://php-errors.readthedocs.io/en/latest/messages/session-callback-must-have-a-return-value-of-type-bool,-ps-returned.html</loc>
   <lastmod>2026-08-11T20:55:34+00:00</lastmod>
+  <changefreq>yearly</changefreq>
+ </url>
+ <url>
+  <loc>https://php-errors.readthedocs.io/en/latest/messages/session-id-must-be-of-type-string,-ps-given.html</loc>
+  <lastmod>2026-11-27T17:42:22+00:00</lastmod>
   <changefreq>yearly</changefreq>
  </url>
  <url>

@@ -23,6 +23,8 @@
   + [cannot apply attributes to multiple constants at once](messages/cannot-apply-attributes-to-multiple-constants-at-once.html)
   + [cannot create closure as attribute argument](messages/cannot-create-closure-as-attribute-argument.html)
   + [cannot use unpacking in attribute argument list](messages/cannot-use-unpacking-in-attribute-argument-list.html)
++ attributes
+  + [cannot directly instantiate reflectionattribute](messages/cannot-directly-instantiate-reflectionattribute.html)
 + autoload
   + [using spl_autoload_call() as a callback for spl_autoload_unregister() is deprecated,](messages/using-spl\_autoload\_callqr-as-a-callback-for-spl\_autoload\_unregisterqr-is-deprecated,.html)
 + bug
@@ -100,6 +102,7 @@
 + constructor
   + [calling dateperiod::__construct(string $isostr, int $options = 0) is deprecated,](messages/calling-dateperiod::\_\_constructqstring-$isostr,-int-$options-=-0r-is-deprecated,.html)
   + [calling intlgregoriancalendar::__construct() with more than 2 arguments is deprecated,](messages/calling-intlgregoriancalendar::\_\_constructqr-with-more-than-2-arguments-is-deprecated,.html)
+  + [cannot directly construct time  duration, use time  duration::from*() methods instead](messages/cannot-directly-construct-time--duration,-use-time--duration::from\*qr-methods-instead.html)
   + [cannot override final %s::__construct() with %s::__construct()](messages/cannot-override-final-ps::\_\_constructqr-with-ps::\_\_constructqr.html)
   + [intllistformatter object is already constructed](messages/intllistformatter-object-is-already-constructed.html)
   + [making a constructor a generator is deprecated](messages/making-a-constructor-a-generator-is-deprecated.html)
@@ -307,6 +310,9 @@
   + [%s(): never returning function must not implicitly return](messages/psqr:-never-returning-function-must-not-implicitly-return.html)
   + [%s hook of property %s::$%s must accept exactly one parameters](messages/ps-hook-of-property-ps::$ps-must-accept-exactly-one-parameters.html)
   + [get hook of property %s::$%s must not have a parameter list](messages/get-hook-of-property-ps::$ps-must-not-have-a-parameter-list.html)
++ functions
+  + [cannot use named placeholder for unknown or variadic parameter $%s](messages/cannot-use-named-placeholder-for-unknown-or-variadic-parameter-$ps.html)
+  + [named parameter $%s overwrites previous %s](messages/named-parameter-$ps-overwrites-previous-ps.html)
 + funny
   + [cannot declare self referencing constant](messages/cannot-declare-self-referencing-constant.html)
 + garbage-collection
@@ -320,6 +326,8 @@
   + [cannot rewind a generator that was already run](messages/cannot-rewind-a-generator-that-was-already-run.html)
   + [making a constructor a generator is deprecated](messages/making-a-constructor-a-generator-is-deprecated.html)
   + [making a destructor a generator is deprecated](messages/making-a-destructor-a-generator-is-deprecated.html)
++ generators
+  + [cannot fetch information from a closed generator](messages/cannot-fetch-information-from-a-closed-generator.html)
 + gmp
   + [must be between 1 and %lu](messages/must-be-between-1-and-plu.html)
   + [must be less than argument #2 ($max)](messages/must-be-less-than-argument-s2-q$maxr.html)
@@ -354,6 +362,7 @@
   + [parameter must have a name](messages/parameter-must-have-a-name.html)
 + internals
   + [invalid printf specifier  "p%c e_core_error](messages/invalid-printf-specifier--ppc-e\_core\_error.html)
+  + [invalid printf specifier  "p%c](messages/invalid-printf-specifier--ppc.html)
 + intersection
   + [type %s cannot be part of an intersection type](messages/type-ps-cannot-be-part-of-an-intersection-type.html)
 + intl
@@ -364,6 +373,8 @@
   + [must be no longer than %d characters](messages/must-be-no-longer-than-pd-characters.html)
   + [must be one of intlnumberrangeformatter::identity_fallback_single_value, ::identity_fallback_approximately_or_single_value, ::identity_fallback_approximately, or ::identity_fallback_range](messages/must-be-one-of-intlnumberrangeformatter::identity\_fallback\_single\_value,-::identity\_fallback\_approximately\_or\_single\_value,-::identity\_fallback\_approximately,-or-::identity\_fallback\_range.html)
   + [passing bool is deprecated, use 1 or  1 instead](messages/passing-bool-is-deprecated,-use-1-or--1-instead.html)
++ io
+  + [cannot directly construct watcher, use context::add](messages/cannot-directly-construct-watcher,-use-context::add.html)
 + iterator
   + [iterator %s returned an invalid value (must return a string, a stream, or an splfileinfo object)](messages/iterator-ps-returned-an-invalid-value-qmust-return-a-string,-a-stream,-or-an-splfileinfo-objectr.html)
   + [iterator does not support rewinding](messages/iterator-does-not-support-rewinding.html)
@@ -434,6 +445,9 @@
   + [the driver_version property is deprecated](messages/the-driver\_version-property-is-deprecated.html)
 + name
   + [syntax error, unexpected identifier "%s"](messages/syntax-error,-unexpected-identifier-ps.html)
++ named-arguments
+  + [cannot use named placeholder for unknown or variadic parameter $%s](messages/cannot-use-named-placeholder-for-unknown-or-variadic-parameter-$ps.html)
+  + [named parameter $%s overwrites previous %s](messages/named-parameter-$ps-overwrites-previous-ps.html)
 + named-parameter
   + [internal function %s%s%s() does not accept named variadic arguments](messages/internal-function-pspspsqr-does-not-accept-named-variadic-arguments.html)
 + namespace
@@ -557,6 +571,7 @@
 + php://filter
   + [using more than %d filters in a php:  filter url is deprecated](messages/using-more-than-pd-filters-in-a-php:--filter-url-is-deprecated.html)
 + polling
+  + [cannot directly construct watcher, use context::add](messages/cannot-directly-construct-watcher,-use-context::add.html)
   + [io  poll  handle cannot be implemented by user classes](messages/io--poll--handle-cannot-be-implemented-by-user-classes.html)
 + posix
   + [must be a bitmask of posix_f_ok, posix_r_ok, posix_w_ok, and posix_x_ok](messages/must-be-a-bitmask-of-posix\_f\_ok,-posix\_r\_ok,-posix\_w\_ok,-and-posix\_x\_ok.html)
@@ -605,6 +620,8 @@
   + [calling %ps() with a given object that is not an instance of the class this property was declared in is deprecated](messages/calling-ppsqr-with-a-given-object-that-is-not-an-instance-of-the-class-this-property-was-declared-in-is-deprecated.html)
   + [calling %ps() with a single argument is deprecated](messages/calling-ppsqr-with-a-single-argument-is-deprecated.html)
   + [calling reflectionmethod::__construct() with 1 argument is deprecated,](messages/calling-reflectionmethod::\_\_constructqr-with-1-argument-is-deprecated,.html)
+  + [cannot directly instantiate reflectionattribute](messages/cannot-directly-instantiate-reflectionattribute.html)
+  + [cannot fetch information from a closed generator](messages/cannot-fetch-information-from-a-closed-generator.html)
   + [cannot use %s() on dynamic property %ps::$%ps](messages/cannot-use-psqr-on-dynamic-property-pps::$pps.html)
   + [cannot use %s() on internal class %ps](messages/cannot-use-psqr-on-internal-class-pps.html)
   + [cannot use %s() on static property %ps::$%ps](messages/cannot-use-psqr-on-static-property-pps::$pps.html)
@@ -660,6 +677,7 @@
 + session
   + [class %s implementing sessionhandlerinterface is missing the create_sid() method which will be required in php 9.0](messages/class-ps-implementing-sessionhandlerinterface-is-missing-the-create\_sidqr-method-which-will-be-required-in-php-9.0.html)
   + [class %s implementing sessionhandlerinterface is missing the validateid() method which will be required in php 9.0](messages/class-ps-implementing-sessionhandlerinterface-is-missing-the-validateidqr-method-which-will-be-required-in-php-9.0.html)
+  + [session id must be of type string, %s given](messages/session-id-must-be-of-type-string,-ps-given.html)
   + [usage of session.trans_sid_hosts ini setting is deprecated](messages/usage-of-session.trans\_sid\_hosts-ini-setting-is-deprecated.html)
   + [usage of session.trans_sid_tags ini setting is deprecated](messages/usage-of-session.trans\_sid\_tags-ini-setting-is-deprecated.html)
 + shutdown
@@ -894,6 +912,8 @@
   + [unmatched \')\'](messages/unmatched-\\r\\.html)
   + [unmatched \']\'](messages/unmatched-\\\]\\.html)
   + [unmatched \'}\'](messages/unmatched-\\}\\.html)
++ time
+  + [cannot directly construct time  duration, use time  duration::from*() methods instead](messages/cannot-directly-construct-time--duration,-use-time--duration::from\*qr-methods-instead.html)
 + tls
   + [must be openssl_encoding_der or openssl_encoding_pem](messages/must-be-openssl\_encoding\_der-or-openssl\_encoding\_pem.html)
   + [must not exceed %d bytes](messages/must-not-exceed-pd-bytes.html)
@@ -925,6 +945,8 @@
   + [type of parameter $%s of hook %s::$%s::set must be compatible with property type](messages/type-of-parameter-$ps-of-hook-ps::$ps::set-must-be-compatible-with-property-type.html)
   + [void can only be used as a standalone type](messages/void-can-only-be-used-as-a-standalone-type.html)
   + [weakmap key must be an object](messages/weakmap-key-must-be-an-object.html)
++ type-checking
+  + [session id must be of type string, %s given](messages/session-id-must-be-of-type-string,-ps-given.html)
 + type-juggling
   + [unexpected nan value was coerced to %s](messages/unexpected-nan-value-was-coerced-to-ps.html)
 + typed-properties

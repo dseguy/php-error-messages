@@ -13,7 +13,7 @@ PHP 8.3 added a dedicated `stream_context_set_options()` function for the array 
 
 $context = stream_context_create();
 
-// 2-argument form: context + a full ["wrapper"]["option"] = value array
+// 2-argument form, context + a full ["wrapper"]["option"] = value array
 stream_context_set_option($context, ['http' => ['method' => 'POST']]);
 
 ?>

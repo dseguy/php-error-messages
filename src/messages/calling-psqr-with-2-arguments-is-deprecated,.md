@@ -14,7 +14,7 @@ As of PHP 8.4, calling any of these functions with the specific, older argument 
 $conn = pg_connect('host=localhost dbname=test');
 $result = pg_query($conn, 'SELECT id, name FROM users');
 
-// 2-argument form: implicit row cursor instead of an explicit $row
+// 2-argument form, implicit row cursor instead of an explicit $row
 echo pg_fetch_result($result, 'name'), "\n";
 
 ?>

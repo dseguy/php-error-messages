@@ -239,7 +239,7 @@ foreach($files as $file) {
 		++$warnings;
 	}
 
-	if (preg_match('/(trait|class|enum|interface|const|new|implements|extends|:|namespace) (?!(int|string|bool|void|never|fn|float|callable|array|iterable|mixed|null|stdClass|class))[a-z]/', $error->code, $r) &&
+	if (preg_match('/(trait|class|enum|interface|const|new|implements|extends|:|namespace) (?!(int|string|bool|void|never|fn|self|float|callable|array|iterable|mixed|null|stdClass|class))[a-z]/', $error->code, $r) &&
 	    !in_array('lower-case-name', $error->tags)) {
 		buildlog("No lower case name '$r[0]' in code in $file");
 		++$warnings;
@@ -335,7 +335,9 @@ foreach($files as $file) {
 	    }
 	}
 
-	if (empty($error->phpVersion)) {
+    if (in_array('not generated', $error->tags)) {
+        // skip it
+    } elseif (empty($error->phpVersion)) {
 		buildlog("Empty phpVersion for $file");
 		++$warnings;
 		continue;
@@ -393,7 +395,8 @@ foreach($files as $file) {
 		}
 	}
 	
-	if (!isset($error->error)) {
+    if (in_array('not generated', $error->tags)) {
+	} elseif (!isset($error->error)) {
 		buildlog("No error for $file");
 		++$warnings;
 	} else {

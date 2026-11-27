@@ -14,7 +14,7 @@ As of PHP 8.4, calling `pg_fetch_result()` with only 2 arguments is deprecated i
 $conn = pg_connect('host=localhost dbname=test');
 $result = pg_query($conn, 'SELECT id, name FROM users');
 
-// 2-argument form: relies on an implicit "current row" cursor
+// 2-argument form, relies on an implicit "current row" cursor
 echo pg_fetch_result($result, 'name'), "\n";
 
 ?>

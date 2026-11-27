@@ -11,7 +11,7 @@ PHP 8.3 added `ReflectionMethod::createFromMethodName()` as a dedicated factory 
 ```php
 <?php
 
-// Single string argument, combining class and method with '::'
+// Single string argument, combining the classname and method with '::'
 $method = new ReflectionMethod('DateTime::format');
 
 echo $method->getName(), "\n";
